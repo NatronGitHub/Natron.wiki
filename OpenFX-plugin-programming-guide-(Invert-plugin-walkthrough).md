@@ -5,7 +5,7 @@
 # Walkthrough: The invert plug-in
 
 
-In this part we will examine the source code of the [Invert plug-in](https://github.com/devernay/openfx-misc/blob/master/Invert)  and comment the relevant parts.
+In this part we will examine the source code of the [Invert plug-in](https://github.com/NatronGitHub/openfx-misc/blob/master/Invert)  and comment the relevant parts.
 
 
 First, let’s take a look at the PluginRegistration.cpp file.
