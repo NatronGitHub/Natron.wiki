@@ -1,3 +1,5 @@
+[Fundamentals Of Natron](https://youtube.com/playlist?list=PLqazFFzUAPc7c67ZuC629CBVL-26e_5QE)
+
 [Intro To Natron Compositing](https://youtube.com/playlist?list=PLW007QhybFgfsVZq05OJbQi6EzuqGrwAI)
 
 [Natron For Beginners](https://youtube.com/playlist?list=PLrDf9zDUI03aJ5a9bEquLAq8vLTcizXDB)
