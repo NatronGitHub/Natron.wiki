@@ -8,7 +8,7 @@
 
 * [Learn Natron Compositing](https://youtube.com/playlist?list=PL0cgxKlfaX1ul0v7ZrrBe9Vjq2O0JJuyw)
 
-* [Natron Tutorial In Spanish](https://youtube.com/playlist?list=PLp3nrXQ77Rlq-NHhBxzTUvwRXCNz6Kut3)
+* [Natron Tutorials In Spanish](https://youtube.com/playlist?list=PLp3nrXQ77Rlq-NHhBxzTUvwRXCNz6Kut3)
 
 * [Motion Graphics In Natron 1](https://www.youtube.com/@MsAlexWorldwide/videos)
 
@@ -16,4 +16,4 @@
 
 * [Natron](https://youtube.com/playlist?list=PLOEn-8MNckXfiqHE8tRIv5li7SL22rMYX)
 
-* 
+* [Natron Beginners Tutorials](https://youtube.com/playlist?list=PLCI9oI4dS9zzYDVpxzUfl9SyxC_F1UksQ)
