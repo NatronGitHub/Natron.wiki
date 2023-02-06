@@ -5,3 +5,5 @@
 [Peanut Butter and Natron](https://www.youtube.com/@peanutbutterandnatron3126/videos)
 
 [Learn Natron Compositing](https://youtube.com/playlist?list=PL0cgxKlfaX1ul0v7ZrrBe9Vjq2O0JJuyw)
+
+[Natron Tutorial In Spanish](https://youtube.com/playlist?list=PLp3nrXQ77Rlq-NHhBxzTUvwRXCNz6Kut3)
