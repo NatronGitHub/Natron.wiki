@@ -16,7 +16,9 @@
 
 * [Motion Graphics In Natron 2](https://youtube.com/playlist?list=PLVDkPait6E40J4TNv-IsrCU4vaOFev2nx)
 
-* [Natron For VFX](https://youtube.com/playlist?list=PLEBpiCNJnQ04KnFrovdZXTRZvIAJRCfrV)
+* [Natron For VFX 1](https://youtube.com/playlist?list=PLEBpiCNJnQ04KnFrovdZXTRZvIAJRCfrV)
+
+* [Natron For VFX 2](https://www.youtube.com/@cgvirus/search?query=natron)
 
 * [Natron Intermediate](https://youtube.com/playlist?list=PLOEn-8MNckXfiqHE8tRIv5li7SL22rMYX)
 
