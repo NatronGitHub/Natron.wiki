@@ -16,5 +16,5 @@
 
 * [Motion Graphics In Natron 2](https://youtube.com/playlist?list=PLVDkPait6E40J4TNv-IsrCU4vaOFev2nx)
 
-* [Natron](https://youtube.com/playlist?list=PLOEn-8MNckXfiqHE8tRIv5li7SL22rMYX)
+* [Natron Intermediate](https://youtube.com/playlist?list=PLOEn-8MNckXfiqHE8tRIv5li7SL22rMYX)
 
