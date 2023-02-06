@@ -16,11 +16,15 @@
 
 * [Motion Graphics In Natron 2](https://youtube.com/playlist?list=PLVDkPait6E40J4TNv-IsrCU4vaOFev2nx)
 
+* [Motion Graphics In Natron 3](https://youtube.com/playlist?list=PL2YjCY2diS4frL-WEITYRM9n4CZQN_DLH)
+
+* [Motion Graphics In Natron 4](https://youtube.com/playlist?list=PLhFzNoTKWqBhObh4_p89XKoKZ63DaQJQG)
+
 * [Natron For VFX 1](https://youtube.com/playlist?list=PLEBpiCNJnQ04KnFrovdZXTRZvIAJRCfrV)
 
 * [Natron For VFX 2](https://www.youtube.com/@cgvirus/search?query=natron)
 
 * [Natron Intermediate](https://youtube.com/playlist?list=PLOEn-8MNckXfiqHE8tRIv5li7SL22rMYX)
 
-* [Natron Quick Tips](https://youtube.com/playlist?list=PLQHCSc6ohrIF9BpWGEL8e_ISZF3NLlALP)
+* [Natron Quick Tips](https://www.youtube.com/@FOSS365/search?query=natron)
 
