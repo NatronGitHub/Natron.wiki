@@ -2,6 +2,6 @@
 
 [Natron For Beginners](https://youtube.com/playlist?list=PLrDf9zDUI03aJ5a9bEquLAq8vLTcizXDB)
 
-[Peanut Butter and Natron](https://www.youtube.com/@peanutbutterandnatron3126)
+[Peanut Butter and Natron](https://www.youtube.com/@peanutbutterandnatron3126/videos)
 
 [Learn Natron Compositing](https://youtube.com/playlist?list=PL0cgxKlfaX1ul0v7ZrrBe9Vjq2O0JJuyw)
