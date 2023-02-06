@@ -2,6 +2,8 @@
 
 * [Natron For Beginners](https://youtube.com/playlist?list=PLrDf9zDUI03aJ5a9bEquLAq8vLTcizXDB)
 
+* [Natron Beginners Tutorials](https://youtube.com/playlist?list=PLCI9oI4dS9zzYDVpxzUfl9SyxC_F1UksQ)
+
 * [Intro To Natron Compositing](https://youtube.com/playlist?list=PLW007QhybFgfsVZq05OJbQi6EzuqGrwAI)
 
 * [Learn Natron Compositing](https://youtube.com/playlist?list=PL0cgxKlfaX1ul0v7ZrrBe9Vjq2O0JJuyw)
@@ -16,4 +18,3 @@
 
 * [Natron](https://youtube.com/playlist?list=PLOEn-8MNckXfiqHE8tRIv5li7SL22rMYX)
 
-* [Natron Beginners Tutorials](https://youtube.com/playlist?list=PLCI9oI4dS9zzYDVpxzUfl9SyxC_F1UksQ)
