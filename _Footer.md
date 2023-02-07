@@ -1,4 +1,4 @@
- ******** ****We Encourage You To Make Your Own Natron Tutorials & Post It On Social Media.************
+  _**We Encourage You To Make Your Own Natron Tutorials & Post It On Social Media.**_
 
 * [Fundamentals Of Natron](https://youtube.com/playlist?list=PLqazFFzUAPc7c67ZuC629CBVL-26e_5QE)
 
