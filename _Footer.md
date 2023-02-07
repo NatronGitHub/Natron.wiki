@@ -12,7 +12,7 @@
 
 * [Peanut Butter and Natron](https://www.youtube.com/@peanutbutterandnatron3126/playlists)
 
-* [Natron Tutorials In Spanish](https://youtube.com/playlist?list=PLp3nrXQ77Rlq-NHhBxzTUvwRXCNz6Kut3)
+* [Natron Tutorials In Portuguese](https://youtube.com/playlist?list=PLp3nrXQ77Rlq-NHhBxzTUvwRXCNz6Kut3)
 
 * [Motion Graphics In Natron 1](https://www.youtube.com/@MsAlexWorldwide/videos)
 
