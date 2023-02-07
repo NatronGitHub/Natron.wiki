@@ -22,7 +22,7 @@
 
 * [Natron For VFX 1](https://youtube.com/playlist?list=PLEBpiCNJnQ04KnFrovdZXTRZvIAJRCfrV)
 
-* [Natron For VFX 2](https://www.youtube.com/@cgvirus/search?query=natron)
+* [Natron For VFX 2](https://www.youtube.com/@cgvirus/playlists)
 
 * [Natron Intermediate](https://youtube.com/playlist?list=PLOEn-8MNckXfiqHE8tRIv5li7SL22rMYX)
 
