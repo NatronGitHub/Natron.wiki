@@ -26,5 +26,5 @@
 
 * [Natron Intermediate](https://youtube.com/playlist?list=PLOEn-8MNckXfiqHE8tRIv5li7SL22rMYX)
 
-* [Natron Quick Tips](https://www.youtube.com/@FOSS365/search?query=natron)
+* [Natron Quick Tips](https://youtube.com/playlist?list=PLQHCSc6ohrIHmu8P7wGNzWmBnGnMEUj3g)
 
